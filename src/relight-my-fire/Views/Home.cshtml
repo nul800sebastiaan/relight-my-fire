@@ -1,0 +1,26 @@
+﻿@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage
+@{
+	Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>@Model.Value("title")</title>
+	<style>
+		body { font-family: Georgia, serif; margin: 0; line-height: 1.7; color: #fff; background: #1b264f; }
+		header { background: #e8590c; padding: 0.5rem 1rem; font: 600 0.85rem system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; text-align: center; }
+		main { max-width: 42rem; margin: 4rem auto; padding: 0 1rem; text-align: center; }
+		h1 { font-size: 3rem; margin-bottom: 1.5rem; color: #ffd43b; }
+		a { color: #ffd43b; }
+	</style>
+</head>
+<body>
+	<header>Deployment slot preview &ndash; new template</header>
+	<main>
+		<h1>@Model.Value("title")</h1>
+		@Model.Value("content")
+	</main>
+</body>
+</html>
